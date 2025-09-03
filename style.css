@@ -1,0 +1,271 @@
+body{
+    background-image: url(2114.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+.header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 160px;
+}
+header{
+    display: flex;
+    background-color: rgba(0, 0, 73, 0.492);
+    color: white;
+    padding: 20px;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    top: -10px;
+    border-radius:  0 0 20px 20px;
+    border: 1px solid white;
+    box-shadow: 0 0 10px rgba(94, 94, 94, 0.34);
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+header nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+header nav ul li a:hover{
+    border-bottom: 1px solid white;
+    padding: 4px;
+}
+
+.main {
+    background-color: rgba(0, 0, 255, 0.307);
+    padding: 10px;
+    width: 50%;
+    margin-left: 20px;
+    color: rgb(189, 189, 189);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(94, 94, 94, 0.34);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    border: 1px solid white;
+}
+
+.main h1{
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.main p{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    color: bisque;
+    margin: 0;
+}
+.main:hover{
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.411);
+}
+.main #icon{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+.main i{
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+}
+.main #icon {
+    position: relative;
+}
+
+.main #icon p {
+    max-width: 0; 
+    opacity: 0;
+    overflow: hidden;
+    white-space: nowrap;   
+    transition: all 0.5s ease;
+    margin: 0;
+}
+
+.main:hover #icon p {
+    max-width: 200px;
+    opacity: 1;
+    font-size: 25px;
+    color: rgb(146, 146, 255);
+}
+
+.show {
+    animation-name: show;
+    animation-duration: 0.7s;    
+    animation-fill-mode: forwards; 
+}
+
+@keyframes show {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); 
+    }
+}
+
+
+.Projectes{
+   background-color: rgba(0, 0, 255, 0.307);
+    padding: 10px;
+    width: 50%;
+    margin-left: 20px;
+    color: rgb(189, 189, 189);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(94, 94, 94, 0.34);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    border: 1px solid white;
+}
+
+.Projectes p{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    color: bisque;
+    margin: 0;
+}
+.Projectes h1{
+    color: rgb(238, 171, 171);
+}
+.Projectes a{
+    text-decoration: none;
+    color: rgb(221, 161, 161);
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin: 0;
+}
+
+main section{
+    max-width: 60%;
+    min-width: 60%;
+}
+
+.Projectes .icon{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+.Projectes i{
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    font-weight: 900;
+}
+.Projectes .icon {
+    position: relative;
+}
+
+.Projectes .icon p {
+    max-width: 0; 
+    opacity: 0;
+    overflow: hidden;
+    white-space: nowrap;   
+    transition: all 0.5s ease;
+    margin: 0;
+}
+
+.Projectes:hover .icon p {
+    max-width: 200px;
+    opacity: 1;
+    font-size: 25px;
+    color: rgb(146, 146, 255);
+}
+
+
+
+.contact-box{
+     background-color: rgba(0, 0, 255, 0.307);
+    padding: 10px;
+    width: 50%;
+    margin-left: 20px;
+    color: rgb(189, 189, 189);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(94, 94, 94, 0.34);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    border: 1px solid white;
+    gap: 10px;
+}
+
+.contact-box input, textarea{
+    width: 50%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    display: block;
+    margin: 10px 0;
+}
+.contact-box input, textarea::placeholder{
+    color: aliceblue;
+}
+.contact-box a{
+    background-color: blue;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 10px 0;
+    text-align: center;
+    display: block;
+    width: 50%;
+    transition: all 0.3s ease;
+}
+
+
+footer{
+    background-color: rgb(0, 0, 55);
+    color: white;
+    text-align: center;
+    padding: 3px;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+}
+footer ul{
+    list-style: none;
+    gap: 5px;
+    width: fit-content;
+
+}
+footer a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+footer a:hover{
+    text-decoration: underline;
+}

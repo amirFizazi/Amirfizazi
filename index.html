@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>My portoflio</title>
+</head>
+<body>
+   <section class="header">
+     <header>
+        <div class="icon">
+            <h1>M-rx</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#main">About</a></li>
+                <li><a href="#">Projectes</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+   </section>
+   <main>
+    <section id="card" class="main">
+        <div class="main-content">
+            <h1>My nick name is M-rx</h1>
+            <p>i have 14 years old, i like programing in my all time and im a vedio game programer and i am a web (front end) devloper ,and finally im a Youtuber</p>
+        </div>
+        <div id="icon">
+              <i class="material-symbols-outlined"> Person</i>
+              <p>Amir fizazi</p>
+        </div>
+    </section>
+    <section id="card" class="Projectes">
+        <h1>My projects</h1>
+        <p>
+            i have alot of projectes but i will show you some of them in this Page <a href="http://github.com/amirdev7" target="_blank" rel="noopener noreferrer">click here</a>
+        </p>
+        <div class="icon">
+            <i class="material-symbols-outlined"> code</i>
+            <p>Code</p>
+        </div>
+    </section>
+      <section id="card" class="contact-box">
+    <h2>Contact by whatsapp</h2>
+    <input type="text" id="name" placeholder="Your name">
+    <textarea id="message" placeholder="Your message..."></textarea>
+    <a style="color: beige;" id="whatsappLink" class="whatsapp-btn" target="_blank">Send</a>
+      </section>
+      <footer>
+        <p>©2025 Amir Fizazi</p>
+          <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#main">About</a></li>
+                <li><a href="#">Projectes</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <p>portoflio web</p>
+      </footer>
+  <script>
+    const link = document.getElementById("whatsappLink");
+    link.addEventListener("click", function() {
+      let name = document.getElementById("name").value;
+      let message = document.getElementById("message").value;
+      let phone = "212679339684"; // 👈 غير هذا لرقمك (بدون +)
+      let url = `https://wa.me/${phone}?text=مرحبا، اسمي ${name}%0A${message}`;
+      link.href = url;
+    });
+  </script>
+
+
+   </main>
+   <script>
+    const elements = document.querySelectorAll("#card"); // غيّر "animate" حسب الكلاس حقك
+
+    const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+        } else {
+        // لو تبغى يختفي لما يطلع من الشاشة
+        entry.target.classList.remove("show");
+        }
+    });
+    }, { threshold: 0.2 });
+
+    elements.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
